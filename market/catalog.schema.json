@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Koreplay Plugin Market v1",
+  "type": "object",
+  "required": ["schemaVersion", "name", "entries"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": "string"},
+    "updatedAt": {"type": "string", "format": "date-time"},
+    "mirrors": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["name", "prefix"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "prefix": {"type": "string", "pattern": "^https?://", "maxLength": 2048}
+        }
+      }
+    },
+    "entries": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind", "versions"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]{0,39}$", "minLength": 1, "maxLength": 40},
+          "name": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["host", "plugin"]},
+          "category": {"type": "string"},
+          "description": {"type": "string"},
+          "icon": {"type": "string", "maxLength": 2048, "description": "Optional PNG, JPEG or GIF icon, relative to catalog.json or an HTTP/HTTPS URL. Empty, missing or failed images use the app fallback icon."},
+          "versions": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 20000,
+            "items": {
+              "type": "object",
+              "required": ["version", "abi", "url", "size", "sha256"],
+              "properties": {
+                "version": {"type": "string", "pattern": "^v?[0-9]+([.][0-9]+){0,3}([-+][0-9A-Za-z.-]+)?$", "maxLength": 80},
+                "versionCode": {"type": "integer", "minimum": 1},
+                "abi": {"enum": ["all", "universal", "any", "arm64-v8a", "armeabi-v7a", "x86_64", "x86"]},
+                "url": {"type": "string", "minLength": 1},
+                "size": {"type": "integer", "minimum": 1},
+                "sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+                "notes": {"type": "string"},
+                "publishedAt": {"type": "string", "format": "date-time"},
+                "minSdk": {"type": "integer", "minimum": 1, "maximum": 10000},
+                "minHostVersion": {"type": "string"},
+                "maxHostVersion": {"type": "string"},
+                "minHostApi": {"type": "integer", "minimum": 1},
+                "maxHostApi": {"type": "integer", "minimum": 1},
+                "hostApi": {"type": "integer", "minimum": 1},
+                "guardSha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

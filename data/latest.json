@@ -1,208 +1,208 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v1.6.0-build.11",
-  "releaseName": "Koreplay v1.6.0-build.11",
-  "publishedAt": "2026-11-27T04:53:17Z",
-  "hostVersion": "1.0.8",
+  "releaseTag": "v1.6.0-build.16",
+  "releaseName": "Koreplay v1.6.0-build.16",
+  "publishedAt": "2026-12-09T11:21:48Z",
+  "hostVersion": "1.0.12",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
+      "version": "1.0.12",
+      "file": "Koreplay-mobile-universal-v1.0.12.apk",
+      "size": 16767143,
+      "sha256": "32abc1aeb7b8c2d71afc556e79420a0a873a89119ea158b14cc3e56234f31993"
+    },
+    {
+      "id": "ijk",
+      "abi": "arm64-v8a",
+      "version": "1.0.2",
+      "file": "ijk-arm64-v8a-v1.0.2.koreplugin",
+      "size": 6252328,
+      "sha256": "c59f88d9522b8716a213ebcd3fab58fa30cdeccf9439e64b55eef9b371c3d219"
+    },
+    {
+      "id": "ijk",
+      "abi": "armeabi-v7a",
+      "version": "1.0.2",
+      "file": "ijk-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 5843815,
+      "sha256": "e91188e111a2e772d7970c8a7c3d21b64b36bfe05dd171114f996e983fd27550"
+    },
+    {
+      "id": "java",
+      "abi": "arm64-v8a",
+      "version": "1.0.1",
+      "file": "java-arm64-v8a-v1.0.1.koreplugin",
+      "size": 15390,
+      "sha256": "a32b5883f4b9ee60250ccfffe7c9469628990c3682fe80d07472f96ea732afb8"
+    },
+    {
+      "id": "java",
+      "abi": "armeabi-v7a",
+      "version": "1.0.1",
+      "file": "java-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 15390,
+      "sha256": "352672cdc9604ad6cb094901413349333335f09ba2459fd48454dd7b8219da15"
+    },
+    {
+      "id": "media3",
+      "abi": "arm64-v8a",
+      "version": "1.0.6",
+      "file": "media3-arm64-v8a-v1.0.6.koreplugin",
+      "size": 13830959,
+      "sha256": "faa976fcbd2733acc01fc407b858491c9bbacafeba88707d2974bae269649190"
+    },
+    {
+      "id": "media3",
+      "abi": "armeabi-v7a",
+      "version": "1.0.6",
+      "file": "media3-armeabi-v7a-v1.0.6.koreplugin",
+      "size": 13229025,
+      "sha256": "6cce7f59bda153a4032dad4bed5dc14926b14a5f6ab99cb962307fcb1399b3e7"
+    },
+    {
+      "id": "node",
+      "abi": "arm64-v8a",
+      "version": "1.0.1",
+      "file": "node-arm64-v8a-v1.0.1.koreplugin",
+      "size": 26794162,
+      "sha256": "69b8f2691a5805069f7d30208750138020ac543d807be59cd702c33480e223e5"
+    },
+    {
+      "id": "node",
+      "abi": "armeabi-v7a",
+      "version": "1.0.1",
+      "file": "node-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 36271208,
+      "sha256": "34bbf736094828aea4df492f6a893a0505bde34013bb641588a2991bf382973d"
+    },
+    {
+      "id": "python",
+      "abi": "arm64-v8a",
+      "version": "1.0.2",
+      "file": "python-arm64-v8a-v1.0.2.koreplugin",
+      "size": 12948437,
+      "sha256": "c68393ef4c65bc4e0eb884664b44be8f4abadc19444949f6a962edf33446b16c"
+    },
+    {
+      "id": "python",
+      "abi": "armeabi-v7a",
+      "version": "1.0.2",
+      "file": "python-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 12298304,
+      "sha256": "ff4415043927ec0b9b0616d1ceca62b5e38755717d4e243503f26ab022a0dedc"
+    },
+    {
+      "id": "quickjs",
+      "abi": "arm64-v8a",
+      "version": "1.0.2",
+      "file": "quickjs-arm64-v8a-v1.0.2.koreplugin",
+      "size": 928783,
+      "sha256": "e9b2027ae609439d889fcb39882a4b43b52e99ad20433eb865409d61ee30bcfc"
+    },
+    {
+      "id": "quickjs",
+      "abi": "armeabi-v7a",
+      "version": "1.0.2",
+      "file": "quickjs-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 879984,
+      "sha256": "798dc144250cd1b861a820d80cf09bf28d7932ddb8736f34dda32e99e3124076"
+    },
+    {
+      "id": "ui",
+      "abi": "arm64-v8a",
+      "version": "1.0.15",
+      "file": "ui-arm64-v8a-v1.0.15.koreplugin",
+      "size": 5157587,
+      "sha256": "fb8260ea0d9cb94c2b5f1c9c20151e2d07d88944f078ec98a454774b73570787"
+    },
+    {
+      "id": "ui",
+      "abi": "armeabi-v7a",
+      "version": "1.0.15",
+      "file": "ui-armeabi-v7a-v1.0.15.koreplugin",
+      "size": 5157261,
+      "sha256": "095bc21d859c7ce6ac7a9ddfff356336a04baafa8206d4e4a7d364b00bfd6f92"
+    },
+    {
+      "id": "demo",
+      "abi": "arm64-v8a",
+      "version": "1.0.2",
+      "name": "计算器 Demo",
+      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
+      "kind": "extension",
+      "mark": "DE",
+      "en": "demo",
+      "file": "demo-arm64-v8a-v1.0.2.koreplugin",
+      "size": 65897,
+      "sha256": "7f7a776bb92b1f252a0141fc496cece90cb52c9cb3bd53b6da240e4ca951d502"
+    },
+    {
+      "id": "demo",
+      "abi": "armeabi-v7a",
+      "version": "1.0.2",
+      "name": "计算器 Demo",
+      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
+      "kind": "extension",
+      "mark": "DE",
+      "en": "demo",
+      "file": "demo-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 65900,
+      "sha256": "93f11e290c66881c168a18822d6ef380227ec9742d5e616ca404167c6ddd8292"
+    },
+    {
+      "id": "nodeprojects",
+      "abi": "arm64-v8a",
+      "version": "1.0.1",
+      "name": "Node.js 项目管理器",
+      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
+      "kind": "extension",
+      "mark": "NO",
+      "en": "nodeprojects",
+      "file": "nodeprojects-arm64-v8a-v1.0.1.koreplugin",
+      "size": 227146,
+      "sha256": "79c762dec73aeeea4c742d506c1a45258dd6e390b4857440db989b8db4d15d9c"
+    },
+    {
+      "id": "nodeprojects",
+      "abi": "armeabi-v7a",
+      "version": "1.0.1",
+      "name": "Node.js 项目管理器",
+      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
+      "kind": "extension",
+      "mark": "NO",
+      "en": "nodeprojects",
+      "file": "nodeprojects-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 227149,
+      "sha256": "30e366e323336d5cee357846e2a1457fa50eb1e657068e810380b379cc696b62"
+    },
+    {
+      "id": "zhuiju",
+      "abi": "arm64-v8a",
       "version": "1.0.8",
-      "file": "Koreplay-mobile-universal-v1.0.8.apk",
-      "size": 16348896,
-      "sha256": "f7ee4925550e184c36a2f171503e3371f7d7b3857efbdfd597447d135943525d"
-    },
-    {
-      "id": "ijk",
-      "abi": "arm64-v8a",
-      "version": "1.0.1",
-      "file": "ijk-arm64-v8a-v1.0.1.koreplugin",
-      "size": 6252082,
-      "sha256": "5271294359d04b111fff28b1e56cf03f33e644d4c0cacfcf23794d23b207102a"
-    },
-    {
-      "id": "ijk",
-      "abi": "armeabi-v7a",
-      "version": "1.0.1",
-      "file": "ijk-armeabi-v7a-v1.0.1.koreplugin",
-      "size": 5843572,
-      "sha256": "112a0535e10c3cbe1efa9441a9f91596913853c4297927f56c215ed1180f74d4"
-    },
-    {
-      "id": "java",
-      "abi": "arm64-v8a",
-      "version": "1.0.0",
-      "file": "java-arm64-v8a-v1.0.0.koreplugin",
-      "size": 15306,
-      "sha256": "8bc6ab325253fdc0c5a18671babf294603bb3d73ee93865820c2225d39a421e8"
-    },
-    {
-      "id": "java",
-      "abi": "armeabi-v7a",
-      "version": "1.0.0",
-      "file": "java-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 15308,
-      "sha256": "d844f770d8ffb83e757ad665d8432b11f8f6143d0b00df444f94670e8a29977a"
-    },
-    {
-      "id": "media3",
-      "abi": "arm64-v8a",
-      "version": "1.0.3",
-      "file": "media3-arm64-v8a-v1.0.3.koreplugin",
-      "size": 13824469,
-      "sha256": "164e824af224af1a5b736b3e6cb0931dbd8b50165e70f775d44015314ea75e5c"
-    },
-    {
-      "id": "media3",
-      "abi": "armeabi-v7a",
-      "version": "1.0.3",
-      "file": "media3-armeabi-v7a-v1.0.3.koreplugin",
-      "size": 13222537,
-      "sha256": "06fc13f2af07e1787017823b59d49d59ca7359ed25869d95b3b57a0979a3783e"
-    },
-    {
-      "id": "node",
-      "abi": "arm64-v8a",
-      "version": "1.0.0",
-      "file": "node-arm64-v8a-v1.0.0.koreplugin",
-      "size": 26793889,
-      "sha256": "5b296df62887395c249f952fc1c13de21b589a7ecedc929d40dc9f0f49b3350d"
-    },
-    {
-      "id": "node",
-      "abi": "armeabi-v7a",
-      "version": "1.0.0",
-      "file": "node-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 36270932,
-      "sha256": "ff2f6db199b5f6c74ce752b0bb597ebbc4cfceb30f04cb6d5bffb163b596792c"
-    },
-    {
-      "id": "python",
-      "abi": "arm64-v8a",
-      "version": "1.0.1",
-      "file": "python-arm64-v8a-v1.0.1.koreplugin",
-      "size": 12948438,
-      "sha256": "9151b323ee6aca4dca17fad57799abaa7d638c7fe2ccfc37fb7c17021b5ea229"
-    },
-    {
-      "id": "python",
-      "abi": "armeabi-v7a",
-      "version": "1.0.1",
-      "file": "python-armeabi-v7a-v1.0.1.koreplugin",
-      "size": 12298303,
-      "sha256": "bfb5d5dfbe66e7a4a0eb1d1d31c7c6414452fe65644360c33c5de2c48dc2b5a2"
-    },
-    {
-      "id": "quickjs",
-      "abi": "arm64-v8a",
-      "version": "1.0.0",
-      "file": "quickjs-arm64-v8a-v1.0.0.koreplugin",
-      "size": 927719,
-      "sha256": "de6ee360c23a73c89a99b15ef5c6df8840266f5595c0497dfd4ecdc61b330540"
-    },
-    {
-      "id": "quickjs",
-      "abi": "armeabi-v7a",
-      "version": "1.0.0",
-      "file": "quickjs-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 878922,
-      "sha256": "111d3b761b1b9452ce2b3083060f786bdad27fe20f3c30ae577e2b42d8918f09"
-    },
-    {
-      "id": "ui",
-      "abi": "arm64-v8a",
-      "version": "1.0.10",
-      "file": "ui-arm64-v8a-v1.0.10.koreplugin",
-      "size": 4589844,
-      "sha256": "c60118eefd8078e37c37d1ed2f55632ecc4c3d9fc9f84f7a8f7f171e93e75037"
-    },
-    {
-      "id": "ui",
-      "abi": "armeabi-v7a",
-      "version": "1.0.10",
-      "file": "ui-armeabi-v7a-v1.0.10.koreplugin",
-      "size": 4589531,
-      "sha256": "63747f5ff7fec6a17c27468787538cb15a41859f06fe2c26b399e09796636899"
-    },
-    {
-      "id": "demo",
-      "abi": "arm64-v8a",
-      "version": "1.0.0",
-      "name": "计算器 Demo",
-      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
-      "kind": "extension",
-      "mark": "DE",
-      "en": "demo",
-      "file": "demo-arm64-v8a-v1.0.0.koreplugin",
-      "size": 22078,
-      "sha256": "468cc2ec7c113cb218822626c75ec6244d32321507e5cf505bd6ff2899461478"
-    },
-    {
-      "id": "demo",
-      "abi": "armeabi-v7a",
-      "version": "1.0.0",
-      "name": "计算器 Demo",
-      "description": "独立扩展示例：表达式计算、状态管理与结果弹窗",
-      "kind": "extension",
-      "mark": "DE",
-      "en": "demo",
-      "file": "demo-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 22079,
-      "sha256": "8885463180be80dfb1f879c94e50137bce873d8823ca7c6f57b51ea881a4efe7"
-    },
-    {
-      "id": "nodeprojects",
-      "abi": "arm64-v8a",
-      "version": "1.0.0",
-      "name": "Node.js 项目管理器",
-      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
-      "kind": "extension",
-      "mark": "NO",
-      "en": "nodeprojects",
-      "file": "nodeprojects-arm64-v8a-v1.0.0.koreplugin",
-      "size": 227144,
-      "sha256": "1addea3c2d4ca50ec71dd52766e38bbfd5a7fd11426934ecb66dd3d0fd5e4b7e"
-    },
-    {
-      "id": "nodeprojects",
-      "abi": "armeabi-v7a",
-      "version": "1.0.0",
-      "name": "Node.js 项目管理器",
-      "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
-      "kind": "extension",
-      "mark": "NO",
-      "en": "nodeprojects",
-      "file": "nodeprojects-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 227145,
-      "sha256": "fb3b52b1d23d86a9fc8e592093e1d5345293a0cfa76a095e0386589f3c81d15f"
-    },
-    {
-      "id": "zhuiju",
-      "abi": "arm64-v8a",
-      "version": "1.0.5",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-arm64-v8a-v1.0.5.koreplugin",
-      "size": 430945,
-      "sha256": "8db2cd7e09cf21b83f8649a4e8df492d69c45a5629944db7837ae69fcbf89925"
+      "file": "zhuiju-arm64-v8a-v1.0.8.koreplugin",
+      "size": 437626,
+      "sha256": "201378f8c92d9518c235e5a4ef96b52054b507e75cfa65ae8066fe55f93116d4"
     },
     {
       "id": "zhuiju",
       "abi": "armeabi-v7a",
-      "version": "1.0.5",
+      "version": "1.0.8",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-armeabi-v7a-v1.0.5.koreplugin",
-      "size": 430949,
-      "sha256": "479f89548d46ac1c2a8ea68b9c71d1871aee813dbc1526821e151d7c1d30a0d0"
+      "file": "zhuiju-armeabi-v7a-v1.0.8.koreplugin",
+      "size": 437628,
+      "sha256": "73975c3227e50eaf4d395586f6bb4392e00e5df31e32cbe2a6c8b8bfb988308e"
     }
   ],
   "checksums": "./data/SHA256SUMS"
