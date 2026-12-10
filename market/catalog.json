@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Koreplay 插件市场",
   "description": "公开发布的本体与插件，保留各架构的历史版本。",
-  "updatedAt": "2026-12-09T09:17:26Z",
+  "updatedAt": "2026-12-09T13:27:30Z",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -21,6 +21,17 @@
       "description": "应用本体与插件管理。",
       "category": "本体",
       "versions": [
+        {
+          "version": "1.0.12",
+          "abi": "all",
+          "url": "./packages/host/1.0.12/all/Koreplay-mobile-universal-v1.0.12.apk",
+          "size": 16767143,
+          "sha256": "32abc1aeb7b8c2d71afc556e79420a0a873a89119ea158b14cc3e56234f31993",
+          "publishedAt": "2026-12-09T11:21:48Z",
+          "versionCode": 1006000,
+          "minSdk": 26,
+          "hostApi": 1
+        },
         {
           "version": "1.0.11",
           "abi": "all",
@@ -451,6 +462,38 @@
       "category": "界面",
       "versions": [
         {
+          "version": "1.0.15",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.0.15/armeabi-v7a/ui-armeabi-v7a-v1.0.15.koreplugin",
+          "size": 5157261,
+          "sha256": "095bc21d859c7ce6ac7a9ddfff356336a04baafa8206d4e4a7d364b00bfd6f92",
+          "publishedAt": "2026-12-09T11:21:48Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.15",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.0.15/arm64-v8a/ui-arm64-v8a-v1.0.15.koreplugin",
+          "size": 5157587,
+          "sha256": "fb8260ea0d9cb94c2b5f1c9c20151e2d07d88944f078ec98a454774b73570787",
+          "publishedAt": "2026-12-09T11:21:48Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
+          "incompatibleHostVersions": [
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
           "version": "1.0.13",
           "abi": "armeabi-v7a",
           "url": "./packages/ui/1.0.13/armeabi-v7a/ui-armeabi-v7a-v1.0.13.koreplugin",
@@ -524,6 +567,7 @@
           "maxHostApi": 1,
           "guardSha256": "64d031085c71f267507ef10d8d34c7b97306a537746cb25c68abfc6679c024a4",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10"
           ]
@@ -540,6 +584,7 @@
           "maxHostApi": 1,
           "guardSha256": "48e4270aab1f5072823e8766065991354a0c989897869ac71089eb519e5fd442",
           "incompatibleHostVersions": [
+            "1.0.12",
             "1.0.11",
             "1.0.10"
           ]

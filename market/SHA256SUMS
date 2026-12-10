@@ -1,3 +1,4 @@
+32abc1aeb7b8c2d71afc556e79420a0a873a89119ea158b14cc3e56234f31993  packages/host/1.0.12/all/Koreplay-mobile-universal-v1.0.12.apk
 6ee01710d40d71dda13a6172c0a696a3365ae1144a439647c13d18bcc0b309c3  packages/host/1.0.11/all/Koreplay-mobile-universal-v1.0.11.apk
 7579635d411e4713425cf6743a51459ee45254d8994977c3963291dde1fa35a4  packages/host/1.0.10/all/Koreplay-mobile-universal-v1.0.10.apk
 d4dcb8a080a7affb338371beff90df01ebeaf9860a02225c69b9c28b0aa8b795  packages/host/1.0.9/all/Koreplay-mobile-universal-v1.0.9.apk
@@ -25,6 +26,8 @@ da96b8a13a90af212d299206da6cef704f9a21b9a65d9e13ff3e0e0680915f5f  packages/quick
 e9d0f4c739e8dd57bb03655eba7d964b4754b439427eb569933ac05029343146  packages/quickjs/1.0.1/arm64-v8a/quickjs-arm64-v8a-v1.0.1.koreplugin
 0c30573573d745711faf8c144d6c429c412cc793fc3c2ab80f4b5e8a2c05475f  packages/ssh/0.3.0/armeabi-v7a/ssh-armeabi-v7a-v0.3.0.koreplugin
 9fb45313c2c03b3da44ca6112d5e17c42202d93f5e321bd3221e5806d064ec53  packages/ssh/0.3.0/arm64-v8a/ssh-arm64-v8a-v0.3.0.koreplugin
+095bc21d859c7ce6ac7a9ddfff356336a04baafa8206d4e4a7d364b00bfd6f92  packages/ui/1.0.15/armeabi-v7a/ui-armeabi-v7a-v1.0.15.koreplugin
+fb8260ea0d9cb94c2b5f1c9c20151e2d07d88944f078ec98a454774b73570787  packages/ui/1.0.15/arm64-v8a/ui-arm64-v8a-v1.0.15.koreplugin
 052a669925888a4b4bcfd8362d4184ae07da9fafe4cb313b6278caaba12f78f3  packages/ui/1.0.13/armeabi-v7a/ui-armeabi-v7a-v1.0.13.koreplugin
 0d290a606812329e9fdb1b85f2c2992b594b2514cebeaea78e5a0e602059b9ff  packages/ui/1.0.13/arm64-v8a/ui-arm64-v8a-v1.0.13.koreplugin
 18a5b88145ff43274e0f674aba5fd2ab7c48e28bd98f754a7c8b02aea1e86cfc  packages/ui/1.0.12/armeabi-v7a/ui-armeabi-v7a-v1.0.12.koreplugin
