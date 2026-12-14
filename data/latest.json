@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v1.6.0-build.19",
-  "releaseName": "Koreplay v1.6.0-build.19",
-  "publishedAt": "2026-12-12T13:17:58Z",
-  "hostVersion": "1.0.16",
+  "releaseTag": "v1.6.0-build.20",
+  "releaseName": "Koreplay v1.6.0-build.20",
+  "publishedAt": "2026-12-14T12:08:53Z",
+  "hostVersion": "1.0.17",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.16",
-      "file": "Koreplay-mobile-universal-v1.0.16.apk",
-      "size": 16771239,
-      "sha256": "a192080a31c5a0c540e7243b106e31971970e05b6f5a89f0ddb0dfa81f437941"
+      "version": "1.0.17",
+      "file": "Koreplay-mobile-universal-v1.0.17.apk",
+      "size": 16775435,
+      "sha256": "e93132cc85d8e10a6db04ee21d826c091215863e5a5d7e9388b060ad769b6be5"
     },
     {
       "id": "ijk",
@@ -49,26 +49,26 @@
     {
       "id": "media3",
       "abi": "arm64-v8a",
-      "version": "1.0.7",
-      "file": "media3-arm64-v8a-v1.0.7.koreplugin",
-      "size": 13840859,
-      "sha256": "554e34aeac87870234c0b3ed9381622190f98842d53dc48a7edb5fdd50e62004"
+      "version": "1.0.8",
+      "file": "media3-arm64-v8a-v1.0.8.koreplugin",
+      "size": 14088681,
+      "sha256": "51348e5989672c099afe3e476952b36f17517e6992d3d3178edf8f6cc3d1374f"
     },
     {
       "id": "media3",
       "abi": "armeabi-v7a",
-      "version": "1.0.7",
-      "file": "media3-armeabi-v7a-v1.0.7.koreplugin",
-      "size": 13238929,
-      "sha256": "2244eb3f09b89d0c912cb50dd10816fe2d758196cb0954eb9618b73e64611d46"
+      "version": "1.0.8",
+      "file": "media3-armeabi-v7a-v1.0.8.koreplugin",
+      "size": 13462846,
+      "sha256": "6f5e208db2e6932d406065843848638a51d8a90dc2c320b630b13a0dff575c14"
     },
     {
       "id": "node",
       "abi": "arm64-v8a",
-      "version": "1.0.1",
-      "file": "node-arm64-v8a-v1.0.1.koreplugin",
-      "size": 26794162,
-      "sha256": "69b8f2691a5805069f7d30208750138020ac543d807be59cd702c33480e223e5"
+      "version": "1.0.2",
+      "file": "node-arm64-v8a-v1.0.2.koreplugin",
+      "size": 37244229,
+      "sha256": "dbf17ee8e19e32b44973c45c246644070a401b5c919db938701b60d87f69615a"
     },
     {
       "id": "node",
@@ -113,18 +113,18 @@
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.18",
-      "file": "ui-arm64-v8a-v1.0.18.koreplugin",
-      "size": 5308027,
-      "sha256": "269ddc1333bb0ec6f47bd79eb5476183c21bc5f1f8879bc3e630b0e5bf0690cd"
+      "version": "1.0.19",
+      "file": "ui-arm64-v8a-v1.0.19.koreplugin",
+      "size": 5331615,
+      "sha256": "31e37f7ca5ff4b70e2761a36307030d02445bfe9caee4898c00182d8d0ce86dc"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.18",
-      "file": "ui-armeabi-v7a-v1.0.18.koreplugin",
-      "size": 5307706,
-      "sha256": "48f644c98fa4414307fb3e59a020ffe9709436efe8ee2b98fa4a8a09fbf46e39"
+      "version": "1.0.19",
+      "file": "ui-armeabi-v7a-v1.0.19.koreplugin",
+      "size": 5331300,
+      "sha256": "1dae4219ceead805c97a9f311aadb353424c3fdd37fa6ae2cde3b08562115659"
     },
     {
       "id": "demo",
@@ -181,28 +181,28 @@
     {
       "id": "zhuiju",
       "abi": "arm64-v8a",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-arm64-v8a-v1.0.10.koreplugin",
-      "size": 605085,
-      "sha256": "65298a35cab2fb2bcfe774ce4a945251fd34b663150125a6371509de48b8828b"
+      "file": "zhuiju-arm64-v8a-v1.0.11.koreplugin",
+      "size": 631130,
+      "sha256": "59c81350f70ef693b5e19b20de071a00ce65a04f512f18ff392a739c0df28e2c"
     },
     {
       "id": "zhuiju",
       "abi": "armeabi-v7a",
-      "version": "1.0.10",
+      "version": "1.0.11",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-armeabi-v7a-v1.0.10.koreplugin",
-      "size": 605086,
-      "sha256": "a00fce7ed44f3b946f814c18757fc73a425c406b71d2aede807e294b9d085091"
+      "file": "zhuiju-armeabi-v7a-v1.0.11.koreplugin",
+      "size": 631131,
+      "sha256": "e4df9d1b8b8c100d18163761df0c0d85e64c707f74f0cff6be121ccc490eb0d0"
     }
   ],
   "checksums": "./data/SHA256SUMS"
