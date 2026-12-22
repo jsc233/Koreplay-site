@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v1.6.0-build.20",
-  "releaseName": "Koreplay v1.6.0-build.20",
-  "publishedAt": "2026-12-14T12:08:53Z",
-  "hostVersion": "1.0.17",
+  "releaseTag": "v1.6.0-build.21",
+  "releaseName": "Koreplay v1.6.0-build.21",
+  "publishedAt": "2026-12-22T02:25:52Z",
+  "hostVersion": "1.0.18",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.17",
-      "file": "Koreplay-mobile-universal-v1.0.17.apk",
+      "version": "1.0.18",
+      "file": "Koreplay-mobile-universal-v1.0.18.apk",
       "size": 16775435,
-      "sha256": "e93132cc85d8e10a6db04ee21d826c091215863e5a5d7e9388b060ad769b6be5"
+      "sha256": "c87eae7ab186cd69a9803de69f85706b4d6111b1d4b0f0ba0006be8ffc3150ce"
     },
     {
       "id": "ijk",
@@ -113,18 +113,18 @@
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.19",
-      "file": "ui-arm64-v8a-v1.0.19.koreplugin",
-      "size": 5331615,
-      "sha256": "31e37f7ca5ff4b70e2761a36307030d02445bfe9caee4898c00182d8d0ce86dc"
+      "version": "1.0.20",
+      "file": "ui-arm64-v8a-v1.0.20.koreplugin",
+      "size": 5379628,
+      "sha256": "1d218961aadbf390bf036817385f31ee526e421482809bacc971e88828a987d5"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.19",
-      "file": "ui-armeabi-v7a-v1.0.19.koreplugin",
-      "size": 5331300,
-      "sha256": "1dae4219ceead805c97a9f311aadb353424c3fdd37fa6ae2cde3b08562115659"
+      "version": "1.0.20",
+      "file": "ui-armeabi-v7a-v1.0.20.koreplugin",
+      "size": 5379313,
+      "sha256": "8654783f36e8cd6a143b7546db8da738a3d2846590d11b0fda58e7b0f0062c98"
     },
     {
       "id": "demo",
@@ -181,28 +181,28 @@
     {
       "id": "zhuiju",
       "abi": "arm64-v8a",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-arm64-v8a-v1.0.11.koreplugin",
-      "size": 631130,
-      "sha256": "59c81350f70ef693b5e19b20de071a00ce65a04f512f18ff392a739c0df28e2c"
+      "file": "zhuiju-arm64-v8a-v1.0.12.koreplugin",
+      "size": 636931,
+      "sha256": "87c2ecd7dc6685fc8bd4d0c2fc3ed5e1ba76bb2786aa47628fd341580e8c150a"
     },
     {
       "id": "zhuiju",
       "abi": "armeabi-v7a",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-armeabi-v7a-v1.0.11.koreplugin",
-      "size": 631131,
-      "sha256": "e4df9d1b8b8c100d18163761df0c0d85e64c707f74f0cff6be121ccc490eb0d0"
+      "file": "zhuiju-armeabi-v7a-v1.0.12.koreplugin",
+      "size": 636931,
+      "sha256": "b247041cb5558036e32dd7e36c6a99448e5a43f2ee6ff3478fd80d31420e1300"
     }
   ],
   "checksums": "./data/SHA256SUMS"
