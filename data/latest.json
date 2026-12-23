@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v1.6.0-build.21",
-  "releaseName": "Koreplay v1.6.0-build.21",
-  "publishedAt": "2026-12-22T02:25:52Z",
-  "hostVersion": "1.0.18",
+  "releaseTag": "v1.6.0-build.22",
+  "releaseName": "Koreplay v1.6.0-build.22",
+  "publishedAt": "2026-12-23T06:32:52Z",
+  "hostVersion": "1.0.19",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.18",
-      "file": "Koreplay-mobile-universal-v1.0.18.apk",
-      "size": 16775435,
-      "sha256": "c87eae7ab186cd69a9803de69f85706b4d6111b1d4b0f0ba0006be8ffc3150ce"
+      "version": "1.0.19",
+      "file": "Koreplay-mobile-universal-v1.0.19.apk",
+      "size": 16779531,
+      "sha256": "3e5198e425920236b2c967cc44383c7df8ffeef7564055c165ac5e142f16a030"
     },
     {
       "id": "ijk",
@@ -65,18 +65,18 @@
     {
       "id": "node",
       "abi": "arm64-v8a",
-      "version": "1.0.2",
-      "file": "node-arm64-v8a-v1.0.2.koreplugin",
-      "size": 37244229,
-      "sha256": "dbf17ee8e19e32b44973c45c246644070a401b5c919db938701b60d87f69615a"
+      "version": "1.0.3",
+      "file": "node-arm64-v8a-v1.0.3.koreplugin",
+      "size": 37244699,
+      "sha256": "52c05a4b989b67ca7b2aa81f1556b0c57dc3de6fcd0ee6469da4d36e7f07e4c5"
     },
     {
       "id": "node",
       "abi": "armeabi-v7a",
-      "version": "1.0.1",
-      "file": "node-armeabi-v7a-v1.0.1.koreplugin",
-      "size": 36271208,
-      "sha256": "34bbf736094828aea4df492f6a893a0505bde34013bb641588a2991bf382973d"
+      "version": "1.0.2",
+      "file": "node-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 36271683,
+      "sha256": "cb7d6fe9d709407e969e649d5beaf073180ee3259d219685015ee350896931df"
     },
     {
       "id": "python",
@@ -113,18 +113,18 @@
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.20",
-      "file": "ui-arm64-v8a-v1.0.20.koreplugin",
-      "size": 5379628,
-      "sha256": "1d218961aadbf390bf036817385f31ee526e421482809bacc971e88828a987d5"
+      "version": "1.0.21",
+      "file": "ui-arm64-v8a-v1.0.21.koreplugin",
+      "size": 5380609,
+      "sha256": "b52fe8e4b3f30e77ee3ef8bc13d95024dc643ca90a261e9ba9dbf69b5bf21f36"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.20",
-      "file": "ui-armeabi-v7a-v1.0.20.koreplugin",
-      "size": 5379313,
-      "sha256": "8654783f36e8cd6a143b7546db8da738a3d2846590d11b0fda58e7b0f0062c98"
+      "version": "1.0.21",
+      "file": "ui-armeabi-v7a-v1.0.21.koreplugin",
+      "size": 5380293,
+      "sha256": "daab74a279a79a6a06860e6c8eb33d240de868cecf925dad4f3364c5bdb939fc"
     },
     {
       "id": "demo",
