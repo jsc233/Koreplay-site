@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v1.6.0-build.23",
-  "releaseName": "Koreplay v1.6.0-build.23",
-  "publishedAt": "2026-12-26T05:53:33Z",
-  "hostVersion": "1.0.20",
+  "releaseTag": "v2.0.0-build.3",
+  "releaseName": "Koreplay v2.0.0-build.3",
+  "publishedAt": "2026-12-29T07:40:08Z",
+  "hostVersion": "1.0.22",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.20",
-      "file": "Koreplay-mobile-universal-v1.0.20.apk",
-      "size": 16787723,
-      "sha256": "b762b34c3c3025392f2a8eab5ad825ce7e6fb2da163fb5ddec86db10edea9af9"
+      "version": "1.0.22",
+      "file": "Koreplay-mobile-universal-v1.0.22.apk",
+      "size": 19507648,
+      "sha256": "2349244bb02bb541ae8399510bde3af2d773f814dff102e61ffbc104aa09fa33"
     },
     {
       "id": "ijk",
@@ -49,18 +49,18 @@
     {
       "id": "media3",
       "abi": "arm64-v8a",
-      "version": "1.0.9",
-      "file": "media3-arm64-v8a-v1.0.9.koreplugin",
-      "size": 14089089,
-      "sha256": "4901c7f20d59ba5fce7faf6e341d5eaa3de0f5181d141f1e231851b6b38ef8c4"
+      "version": "1.0.10",
+      "file": "media3-arm64-v8a-v1.0.10.koreplugin",
+      "size": 14089067,
+      "sha256": "3d465de4a6c62784694dd36ff43665641a53e2b9d119508b018e142a7468abc2"
     },
     {
       "id": "media3",
       "abi": "armeabi-v7a",
-      "version": "1.0.9",
-      "file": "media3-armeabi-v7a-v1.0.9.koreplugin",
-      "size": 13463252,
-      "sha256": "2637fea8cec2817b085da37e7e588f9b7529766e05050c39d7076abf5d88b3a6"
+      "version": "1.0.10",
+      "file": "media3-armeabi-v7a-v1.0.10.koreplugin",
+      "size": 13463224,
+      "sha256": "180c45cc90cd5a2b7fcf7a62ac68ffb8c2695963b1b9396964a3d59c2ad7fd5e"
     },
     {
       "id": "node",
@@ -97,34 +97,86 @@
     {
       "id": "quickjs",
       "abi": "arm64-v8a",
-      "version": "1.0.2",
-      "file": "quickjs-arm64-v8a-v1.0.2.koreplugin",
-      "size": 928783,
-      "sha256": "e9b2027ae609439d889fcb39882a4b43b52e99ad20433eb865409d61ee30bcfc"
+      "version": "1.0.3",
+      "file": "quickjs-arm64-v8a-v1.0.3.koreplugin",
+      "size": 931646,
+      "sha256": "0b1a77d100434d9308dd8e342aafeda32163f7a6b47d1ba0b4c1c7fcf7921258"
     },
     {
       "id": "quickjs",
       "abi": "armeabi-v7a",
-      "version": "1.0.2",
-      "file": "quickjs-armeabi-v7a-v1.0.2.koreplugin",
-      "size": 879984,
-      "sha256": "798dc144250cd1b861a820d80cf09bf28d7932ddb8736f34dda32e99e3124076"
+      "version": "1.0.3",
+      "file": "quickjs-armeabi-v7a-v1.0.3.koreplugin",
+      "size": 882850,
+      "sha256": "dde071450c66c7c2aebf8b4116c82a50e666af98c684cbed4815b93eaba65dde"
     },
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.22",
-      "file": "ui-arm64-v8a-v1.0.22.koreplugin",
-      "size": 5551303,
-      "sha256": "354f5dc81b3842be832769f596862e02e6b8c9927e43cb12c4cc774c60cdfba2"
+      "version": "1.0.25",
+      "file": "ui-arm64-v8a-v1.0.25.koreplugin",
+      "size": 5947976,
+      "sha256": "498aeaab70a416648e48f7fb4291fc0cfe609fc454545d777a7a552f3cf1edf7"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.22",
-      "file": "ui-armeabi-v7a-v1.0.22.koreplugin",
-      "size": 5550986,
-      "sha256": "6f910b029bf2468d22d36078f46bdecdd2728bc371ca84a3da12e30c50bdd74e"
+      "version": "1.0.25",
+      "file": "ui-armeabi-v7a-v1.0.25.koreplugin",
+      "size": 5947661,
+      "sha256": "6c14e4ef6e93154c0f1e12e75efe1e78f99b9af9b2649a6f5f48b8a5bbccf4b0"
+    },
+    {
+      "id": "audio",
+      "abi": "arm64-v8a",
+      "version": "1.0.1",
+      "name": "听书",
+      "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
+      "kind": "extension",
+      "mark": "AU",
+      "en": "audio",
+      "file": "audio-arm64-v8a-v1.0.1.koreplugin",
+      "size": 193978,
+      "sha256": "69a6745790617522c6f94d0a61e703d1186aafce1bf18b762a70c33933d56e97"
+    },
+    {
+      "id": "audio",
+      "abi": "armeabi-v7a",
+      "version": "1.0.1",
+      "name": "听书",
+      "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
+      "kind": "extension",
+      "mark": "AU",
+      "en": "audio",
+      "file": "audio-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 193977,
+      "sha256": "0f662141c82513f5821201a99f689e23c90d62389e461aef66e6f02dbec45a1c"
+    },
+    {
+      "id": "comic",
+      "abi": "arm64-v8a",
+      "version": "1.0.1",
+      "name": "漫画",
+      "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
+      "kind": "extension",
+      "mark": "CO",
+      "en": "comic",
+      "file": "comic-arm64-v8a-v1.0.1.koreplugin",
+      "size": 216832,
+      "sha256": "8d1528aebb74935b63265b1a58af58531abc8bfb2af0e91ac98a65c051e14660"
+    },
+    {
+      "id": "comic",
+      "abi": "armeabi-v7a",
+      "version": "1.0.1",
+      "name": "漫画",
+      "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
+      "kind": "extension",
+      "mark": "CO",
+      "en": "comic",
+      "file": "comic-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 216833,
+      "sha256": "3fb58b9b0f954c88962da4a6535c9dea8ac6101262305b3a4a9bf11778bb1fc5"
     },
     {
       "id": "demo",
@@ -179,30 +231,56 @@
       "sha256": "2b0b114184834b4c44784bf41d1b29ad182f3a4fd4c19f098de00ea9f1e36e3d"
     },
     {
+      "id": "novel",
+      "abi": "arm64-v8a",
+      "version": "1.0.1",
+      "name": "小说",
+      "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
+      "kind": "extension",
+      "mark": "NO",
+      "en": "novel",
+      "file": "novel-arm64-v8a-v1.0.1.koreplugin",
+      "size": 253154,
+      "sha256": "07f89d8cd08cb16299dfbf9caa191fb9bbcc2a4bd71556e5df7550221c140583"
+    },
+    {
+      "id": "novel",
+      "abi": "armeabi-v7a",
+      "version": "1.0.1",
+      "name": "小说",
+      "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
+      "kind": "extension",
+      "mark": "NO",
+      "en": "novel",
+      "file": "novel-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 253158,
+      "sha256": "cc957cd8676f2d539840aff2541bfeecf95446ee35256e153cec69f16aba2aca"
+    },
+    {
       "id": "zhuiju",
       "abi": "arm64-v8a",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-arm64-v8a-v1.0.12.koreplugin",
-      "size": 636931,
-      "sha256": "87c2ecd7dc6685fc8bd4d0c2fc3ed5e1ba76bb2786aa47628fd341580e8c150a"
+      "file": "zhuiju-arm64-v8a-v1.0.13.koreplugin",
+      "size": 637231,
+      "sha256": "f575040eac4095d05998910aaad6eee6e7479acffd5a8edb309f09c86c3f1760"
     },
     {
       "id": "zhuiju",
       "abi": "armeabi-v7a",
-      "version": "1.0.12",
+      "version": "1.0.13",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-armeabi-v7a-v1.0.12.koreplugin",
-      "size": 636931,
-      "sha256": "b247041cb5558036e32dd7e36c6a99448e5a43f2ee6ff3478fd80d31420e1300"
+      "file": "zhuiju-armeabi-v7a-v1.0.13.koreplugin",
+      "size": 637230,
+      "sha256": "a6bd3ed859a95028e1d4c2d698180ce1d9c8ea553e183a374e2f8ecb883b2d0a"
     }
   ],
   "checksums": "./data/SHA256SUMS"
