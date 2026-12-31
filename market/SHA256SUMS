@@ -1,3 +1,4 @@
+ea1c75712c0b5f5caa88f6d621010f04e8ec050820a96881742e843c1340d301  packages/host/1.0.25/all/Koreplay-mobile-universal-v1.0.25.apk
 7f2c019b4e305f3a11c9e6640ccaa94af36f7a655aa5fcd5ff5df75d73dabe96  packages/host/1.0.23/all/Koreplay-mobile-universal-v1.0.23.apk
 2349244bb02bb541ae8399510bde3af2d773f814dff102e61ffbc104aa09fa33  packages/host/1.0.22/all/Koreplay-mobile-universal-v1.0.22.apk
 1c1aaca4a350823d8794bd240220757478aa2487b26633122dc641dfce4a5cd6  packages/host/1.0.21/all/Koreplay-mobile-universal-v1.0.21.apk
@@ -17,8 +18,12 @@ d4dcb8a080a7affb338371beff90df01ebeaf9860a02225c69b9c28b0aa8b795  packages/host/
 6d0bb8324ad3a240d8c25d1a17642d5e4d8d02648380f388bacd93d20cf3e7c7  packages/demo/1.0.1/arm64-v8a/demo-arm64-v8a-v1.0.1.koreplugin
 e91188e111a2e772d7970c8a7c3d21b64b36bfe05dd171114f996e983fd27550  packages/ijk/1.0.2/armeabi-v7a/ijk-armeabi-v7a-v1.0.2.koreplugin
 c59f88d9522b8716a213ebcd3fab58fa30cdeccf9439e64b55eef9b371c3d219  packages/ijk/1.0.2/arm64-v8a/ijk-arm64-v8a-v1.0.2.koreplugin
+0a925f28e544ab389b3762bdad85188a9f8e9e96651e7ad21e88104f34fdfa41  packages/java/1.0.2/armeabi-v7a/java-armeabi-v7a-v1.0.2.koreplugin
+59c08a7478ce15b1cb9b402317cf772b9ba332834ca5816a93231c79185faf0b  packages/java/1.0.2/arm64-v8a/java-arm64-v8a-v1.0.2.koreplugin
 352672cdc9604ad6cb094901413349333335f09ba2459fd48454dd7b8219da15  packages/java/1.0.1/armeabi-v7a/java-armeabi-v7a-v1.0.1.koreplugin
 a32b5883f4b9ee60250ccfffe7c9469628990c3682fe80d07472f96ea732afb8  packages/java/1.0.1/arm64-v8a/java-arm64-v8a-v1.0.1.koreplugin
+e08a3dea19f58a99b0a1a0c23cdd98231d92eceba4f60e6fe39d89de1aa068aa  packages/media3/1.0.11/armeabi-v7a/media3-armeabi-v7a-v1.0.11.koreplugin
+9dd8326291adc1bb6954c6a2bbaa81bc06a0c77c48a4ac2db19b761d0515eb02  packages/media3/1.0.11/arm64-v8a/media3-arm64-v8a-v1.0.11.koreplugin
 180c45cc90cd5a2b7fcf7a62ac68ffb8c2695963b1b9396964a3d59c2ad7fd5e  packages/media3/1.0.10/armeabi-v7a/media3-armeabi-v7a-v1.0.10.koreplugin
 3d465de4a6c62784694dd36ff43665641a53e2b9d119508b018e142a7468abc2  packages/media3/1.0.10/arm64-v8a/media3-arm64-v8a-v1.0.10.koreplugin
 2637fea8cec2817b085da37e7e588f9b7529766e05050c39d7076abf5d88b3a6  packages/media3/1.0.9/armeabi-v7a/media3-armeabi-v7a-v1.0.9.koreplugin
@@ -52,6 +57,8 @@ da96b8a13a90af212d299206da6cef704f9a21b9a65d9e13ff3e0e0680915f5f  packages/quick
 e9d0f4c739e8dd57bb03655eba7d964b4754b439427eb569933ac05029343146  packages/quickjs/1.0.1/arm64-v8a/quickjs-arm64-v8a-v1.0.1.koreplugin
 0c30573573d745711faf8c144d6c429c412cc793fc3c2ab80f4b5e8a2c05475f  packages/ssh/0.3.0/armeabi-v7a/ssh-armeabi-v7a-v0.3.0.koreplugin
 9fb45313c2c03b3da44ca6112d5e17c42202d93f5e321bd3221e5806d064ec53  packages/ssh/0.3.0/arm64-v8a/ssh-arm64-v8a-v0.3.0.koreplugin
+245f1df4e57f4e0a564346282f154e8ff1b7d3e0bbef2a1ae54d2265acf2e87e  packages/ui/1.0.27/armeabi-v7a/ui-armeabi-v7a-v1.0.27.koreplugin
+b54ca0f44d79d8035a9b7dc865626e807d021c804a236e24f484dc9238571737  packages/ui/1.0.27/arm64-v8a/ui-arm64-v8a-v1.0.27.koreplugin
 b1eec988e0af9fef8bf619534a6ac841e2c741057ee9882003ea859f7f271ec9  packages/ui/1.0.26/armeabi-v7a/ui-armeabi-v7a-v1.0.26.koreplugin
 f71e9dba3b12b8665de56b08c803683cbe5914e62e1ba49c7d02f948171cd595  packages/ui/1.0.26/arm64-v8a/ui-arm64-v8a-v1.0.26.koreplugin
 6c14e4ef6e93154c0f1e12e75efe1e78f99b9af9b2649a6f5f48b8a5bbccf4b0  packages/ui/1.0.25/armeabi-v7a/ui-armeabi-v7a-v1.0.25.koreplugin

@@ -2,7 +2,8 @@
   "schemaVersion": 1,
   "name": "Koreplay 插件市场",
   "description": "公开发布的本体与插件，保留各架构的历史版本。",
-  "updatedAt": "2026-12-30T07:20:27Z",
+  "updatedAt": "2026-12-30T15:06:42Z",
+  "statsEndpoint": "https://koreplay-stats.dsglyy.xyz/hit",
   "mirrors": [
     {
       "name": "GH Proxy · com",
@@ -21,6 +22,17 @@
       "description": "应用本体与插件管理。",
       "category": "本体",
       "versions": [
+        {
+          "version": "1.0.25",
+          "abi": "all",
+          "url": "./packages/host/1.0.25/all/Koreplay-mobile-universal-v1.0.25.apk",
+          "size": 19515840,
+          "sha256": "ea1c75712c0b5f5caa88f6d621010f04e8ec050820a96881742e843c1340d301",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "versionCode": 2000000,
+          "minSdk": 26,
+          "hostApi": 1
+        },
         {
           "version": "1.0.23",
           "abi": "all",
@@ -1413,6 +1425,17 @@
       "category": "本体",
       "versions": [
         {
+          "version": "1.0.25",
+          "abi": "all",
+          "url": "./packages/host/1.0.25/all/Koreplay-mobile-universal-v1.0.25.apk",
+          "size": 19515840,
+          "sha256": "ea1c75712c0b5f5caa88f6d621010f04e8ec050820a96881742e843c1340d301",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "versionCode": 2000000,
+          "minSdk": 26,
+          "hostApi": 1
+        },
+        {
           "version": "1.0.23",
           "abi": "all",
           "url": "./packages/host/1.0.23/all/Koreplay-mobile-universal-v1.0.23.apk",
@@ -1666,6 +1689,54 @@
       "category": "运行时",
       "versions": [
         {
+          "version": "1.0.2",
+          "abi": "armeabi-v7a",
+          "url": "./packages/java/1.0.2/armeabi-v7a/java-armeabi-v7a-v1.0.2.koreplugin",
+          "size": 15389,
+          "sha256": "0a925f28e544ab389b3762bdad85188a9f8e9e96651e7ad21e88104f34fdfa41",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "c445992d558336efcfde3d534bdbadfc28d54c363f3d6fd61f75c6b479d74874",
+          "incompatibleHostVersions": [
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "abi": "arm64-v8a",
+          "url": "./packages/java/1.0.2/arm64-v8a/java-arm64-v8a-v1.0.2.koreplugin",
+          "size": 15386,
+          "sha256": "59c08a7478ce15b1cb9b402317cf772b9ba332834ca5816a93231c79185faf0b",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "f340c952ce358c0faed75d06f58f61ec7ed711290a10d2dc6f6cfb8ec2590712",
+          "incompatibleHostVersions": [
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
           "version": "1.0.1",
           "abi": "armeabi-v7a",
           "url": "./packages/java/1.0.1/armeabi-v7a/java-armeabi-v7a-v1.0.1.koreplugin",
@@ -1699,6 +1770,54 @@
       "description": "Media3 播放引擎。",
       "category": "播放器",
       "versions": [
+        {
+          "version": "1.0.11",
+          "abi": "armeabi-v7a",
+          "url": "./packages/media3/1.0.11/armeabi-v7a/media3-armeabi-v7a-v1.0.11.koreplugin",
+          "size": 13464348,
+          "sha256": "e08a3dea19f58a99b0a1a0c23cdd98231d92eceba4f60e6fe39d89de1aa068aa",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "c445992d558336efcfde3d534bdbadfc28d54c363f3d6fd61f75c6b479d74874",
+          "incompatibleHostVersions": [
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.11",
+          "abi": "arm64-v8a",
+          "url": "./packages/media3/1.0.11/arm64-v8a/media3-arm64-v8a-v1.0.11.koreplugin",
+          "size": 14090178,
+          "sha256": "9dd8326291adc1bb6954c6a2bbaa81bc06a0c77c48a4ac2db19b761d0515eb02",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "f340c952ce358c0faed75d06f58f61ec7ed711290a10d2dc6f6cfb8ec2590712",
+          "incompatibleHostVersions": [
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
         {
           "version": "1.0.10",
           "abi": "armeabi-v7a",
@@ -2253,6 +2372,58 @@
       "description": "首页、媒体浏览、设置与播放器界面。",
       "category": "界面",
       "versions": [
+        {
+          "version": "1.0.27",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.0.27/armeabi-v7a/ui-armeabi-v7a-v1.0.27.koreplugin",
+          "size": 6038187,
+          "sha256": "245f1df4e57f4e0a564346282f154e8ff1b7d3e0bbef2a1ae54d2265acf2e87e",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "c445992d558336efcfde3d534bdbadfc28d54c363f3d6fd61f75c6b479d74874",
+          "incompatibleHostVersions": [
+            "1.0.22",
+            "1.0.21",
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.27",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.0.27/arm64-v8a/ui-arm64-v8a-v1.0.27.koreplugin",
+          "size": 6038503,
+          "sha256": "b54ca0f44d79d8035a9b7dc865626e807d021c804a236e24f484dc9238571737",
+          "publishedAt": "2026-12-30T15:01:20Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "f340c952ce358c0faed75d06f58f61ec7ed711290a10d2dc6f6cfb8ec2590712",
+          "incompatibleHostVersions": [
+            "1.0.22",
+            "1.0.21",
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
         {
           "version": "1.0.26",
           "abi": "armeabi-v7a",
