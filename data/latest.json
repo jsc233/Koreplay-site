@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v2.0.0-build.5",
-  "releaseName": "Koreplay v2.0.0-build.5",
-  "publishedAt": "2026-12-30T15:01:20Z",
-  "hostVersion": "1.0.25",
+  "releaseTag": "v2.0.0-build.6",
+  "releaseName": "Koreplay v2.0.0-build.6",
+  "publishedAt": "2027-01-01T07:32:01Z",
+  "hostVersion": "1.0.26",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.25",
-      "file": "Koreplay-mobile-universal-v1.0.25.apk",
-      "size": 19515840,
-      "sha256": "ea1c75712c0b5f5caa88f6d621010f04e8ec050820a96881742e843c1340d301"
+      "version": "1.0.26",
+      "file": "Koreplay-mobile-universal-v1.0.26.apk",
+      "size": 19544512,
+      "sha256": "f7aa12475efb39a141dd7ddc503235819e3a3cd1dd89a283ea61cf02a6aaba2b"
     },
     {
       "id": "ijk",
@@ -81,18 +81,18 @@
     {
       "id": "python",
       "abi": "arm64-v8a",
-      "version": "1.0.2",
-      "file": "python-arm64-v8a-v1.0.2.koreplugin",
-      "size": 12948437,
-      "sha256": "c68393ef4c65bc4e0eb884664b44be8f4abadc19444949f6a962edf33446b16c"
+      "version": "1.0.3",
+      "file": "python-arm64-v8a-v1.0.3.koreplugin",
+      "size": 12948591,
+      "sha256": "3608e3d039848b01da2b25aeb1caf062da1dd4217b627220c402988256b06687"
     },
     {
       "id": "python",
       "abi": "armeabi-v7a",
-      "version": "1.0.2",
-      "file": "python-armeabi-v7a-v1.0.2.koreplugin",
-      "size": 12298304,
-      "sha256": "ff4415043927ec0b9b0616d1ceca62b5e38755717d4e243503f26ab022a0dedc"
+      "version": "1.0.3",
+      "file": "python-armeabi-v7a-v1.0.3.koreplugin",
+      "size": 12298457,
+      "sha256": "112c3cb8d96c5f90c782fed1b2803039ae26f8aef3c6546a08381f1d667c05c0"
     },
     {
       "id": "quickjs",
@@ -113,18 +113,18 @@
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.27",
-      "file": "ui-arm64-v8a-v1.0.27.koreplugin",
-      "size": 6038503,
-      "sha256": "b54ca0f44d79d8035a9b7dc865626e807d021c804a236e24f484dc9238571737"
+      "version": "1.0.28",
+      "file": "ui-arm64-v8a-v1.0.28.koreplugin",
+      "size": 6103829,
+      "sha256": "28690487c4ff51a990cf3d403d354ca31bd810294984a053fc06de54ae3b0235"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.27",
-      "file": "ui-armeabi-v7a-v1.0.27.koreplugin",
-      "size": 6038187,
-      "sha256": "245f1df4e57f4e0a564346282f154e8ff1b7d3e0bbef2a1ae54d2265acf2e87e"
+      "version": "1.0.28",
+      "file": "ui-armeabi-v7a-v1.0.28.koreplugin",
+      "size": 6103514,
+      "sha256": "ae1c416fc9656f4d070b0e09c157394bbdc7706d207a8c01d9dcdb82084474a0"
     },
     {
       "id": "audio",
@@ -203,6 +203,32 @@
       "file": "demo-armeabi-v7a-v1.0.2.koreplugin",
       "size": 65900,
       "sha256": "93f11e290c66881c168a18822d6ef380227ec9742d5e616ca404167c6ddd8292"
+    },
+    {
+      "id": "download",
+      "abi": "arm64-v8a",
+      "version": "1.0.0",
+      "name": "离线下载",
+      "description": "按剧集和画质保存视频，支持多任务并发、多线程加速、边下边播、断点续传与空间管理",
+      "kind": "extension",
+      "mark": "DO",
+      "en": "download",
+      "file": "download-arm64-v8a-v1.0.0.koreplugin",
+      "size": 221941,
+      "sha256": "d2e59fadef7317a55b962148cea48b1691bc76db3dd4f7df02378b5dd3e561ce"
+    },
+    {
+      "id": "download",
+      "abi": "armeabi-v7a",
+      "version": "1.0.0",
+      "name": "离线下载",
+      "description": "按剧集和画质保存视频，支持多任务并发、多线程加速、边下边播、断点续传与空间管理",
+      "kind": "extension",
+      "mark": "DO",
+      "en": "download",
+      "file": "download-armeabi-v7a-v1.0.0.koreplugin",
+      "size": 221939,
+      "sha256": "9532b3ad6f778a49ba18bae022d22fe15400fc039a0d41cb1035a98b11ff027d"
     },
     {
       "id": "nodeprojects",

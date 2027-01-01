@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "Koreplay 插件市场",
   "description": "公开发布的本体与插件，保留各架构的历史版本。",
-  "updatedAt": "2026-12-30T15:06:42Z",
+  "updatedAt": "2027-01-01T07:37:15Z",
   "statsEndpoint": "https://koreplay-stats.dsglyy.xyz/hit",
   "mirrors": [
     {
@@ -22,6 +22,17 @@
       "description": "应用本体与插件管理。",
       "category": "本体",
       "versions": [
+        {
+          "version": "1.0.26",
+          "abi": "all",
+          "url": "./packages/host/1.0.26/all/Koreplay-mobile-universal-v1.0.26.apk",
+          "size": 19544512,
+          "sha256": "f7aa12475efb39a141dd7ddc503235819e3a3cd1dd89a283ea61cf02a6aaba2b",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "versionCode": 2000000,
+          "minSdk": 26,
+          "hostApi": 1
+        },
         {
           "version": "1.0.25",
           "abi": "all",
@@ -1425,6 +1436,17 @@
       "category": "本体",
       "versions": [
         {
+          "version": "1.0.26",
+          "abi": "all",
+          "url": "./packages/host/1.0.26/all/Koreplay-mobile-universal-v1.0.26.apk",
+          "size": 19544512,
+          "sha256": "f7aa12475efb39a141dd7ddc503235819e3a3cd1dd89a283ea61cf02a6aaba2b",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "versionCode": 2000000,
+          "minSdk": 26,
+          "hostApi": 1
+        },
+        {
           "version": "1.0.25",
           "abi": "all",
           "url": "./packages/host/1.0.25/all/Koreplay-mobile-universal-v1.0.25.apk",
@@ -2199,6 +2221,54 @@
       "category": "运行时",
       "versions": [
         {
+          "version": "1.0.3",
+          "abi": "armeabi-v7a",
+          "url": "./packages/python/1.0.3/armeabi-v7a/python-armeabi-v7a-v1.0.3.koreplugin",
+          "size": 12298457,
+          "sha256": "112c3cb8d96c5f90c782fed1b2803039ae26f8aef3c6546a08381f1d667c05c0",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "c445992d558336efcfde3d534bdbadfc28d54c363f3d6fd61f75c6b479d74874",
+          "incompatibleHostVersions": [
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.3",
+          "abi": "arm64-v8a",
+          "url": "./packages/python/1.0.3/arm64-v8a/python-arm64-v8a-v1.0.3.koreplugin",
+          "size": 12948591,
+          "sha256": "3608e3d039848b01da2b25aeb1caf062da1dd4217b627220c402988256b06687",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "f340c952ce358c0faed75d06f58f61ec7ed711290a10d2dc6f6cfb8ec2590712",
+          "incompatibleHostVersions": [
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
           "version": "1.0.2",
           "abi": "armeabi-v7a",
           "url": "./packages/python/1.0.2/armeabi-v7a/python-armeabi-v7a-v1.0.2.koreplugin",
@@ -2372,6 +2442,62 @@
       "description": "首页、媒体浏览、设置与播放器界面。",
       "category": "界面",
       "versions": [
+        {
+          "version": "1.0.28",
+          "abi": "armeabi-v7a",
+          "url": "./packages/ui/1.0.28/armeabi-v7a/ui-armeabi-v7a-v1.0.28.koreplugin",
+          "size": 6103514,
+          "sha256": "ae1c416fc9656f4d070b0e09c157394bbdc7706d207a8c01d9dcdb82084474a0",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "c445992d558336efcfde3d534bdbadfc28d54c363f3d6fd61f75c6b479d74874",
+          "incompatibleHostVersions": [
+            "1.0.25",
+            "1.0.23",
+            "1.0.22",
+            "1.0.21",
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.28",
+          "abi": "arm64-v8a",
+          "url": "./packages/ui/1.0.28/arm64-v8a/ui-arm64-v8a-v1.0.28.koreplugin",
+          "size": 6103829,
+          "sha256": "28690487c4ff51a990cf3d403d354ca31bd810294984a053fc06de54ae3b0235",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "f340c952ce358c0faed75d06f58f61ec7ed711290a10d2dc6f6cfb8ec2590712",
+          "incompatibleHostVersions": [
+            "1.0.25",
+            "1.0.23",
+            "1.0.22",
+            "1.0.21",
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
         {
           "version": "1.0.27",
           "abi": "armeabi-v7a",
@@ -3465,7 +3591,8 @@
             "1.0.9"
           ]
         }
-      ]
+      ],
+      "description": "小说书架、分类与搜索，支持仿真翻页、TTS 朗读与分章离线下载"
     },
     {
       "id": "comic",
@@ -3569,7 +3696,8 @@
             "1.0.9"
           ]
         }
-      ]
+      ],
+      "description": "漫画书架、分类与搜索，支持条漫滚动、横屏双页与整话离线缓存"
     },
     {
       "id": "audio",
@@ -3661,6 +3789,72 @@
           "maxHostApi": 1,
           "guardSha256": "f340c952ce358c0faed75d06f58f61ec7ed711290a10d2dc6f6cfb8ec2590712",
           "incompatibleHostVersions": [
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        }
+      ],
+      "description": "听书书架与黑胶沉浸播放页，支持后台播放、悬浮条与离线缓存"
+    },
+    {
+      "id": "download",
+      "name": "离线下载",
+      "kind": "plugin",
+      "category": "扩展",
+      "description": "按剧集和画质缓存视频，支持多任务并发、多线程加速、边下边播、断点续传与空间管理",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "abi": "armeabi-v7a",
+          "url": "./packages/download/1.0.0/armeabi-v7a/download-armeabi-v7a-v1.0.0.koreplugin",
+          "size": 221939,
+          "sha256": "9532b3ad6f778a49ba18bae022d22fe15400fc039a0d41cb1035a98b11ff027d",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "c445992d558336efcfde3d534bdbadfc28d54c363f3d6fd61f75c6b479d74874",
+          "incompatibleHostVersions": [
+            "1.0.25",
+            "1.0.23",
+            "1.0.22",
+            "1.0.21",
+            "1.0.20",
+            "1.0.19",
+            "1.0.18",
+            "1.0.17",
+            "1.0.15",
+            "1.0.13",
+            "1.0.12",
+            "1.0.11",
+            "1.0.10",
+            "1.0.9"
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "abi": "arm64-v8a",
+          "url": "./packages/download/1.0.0/arm64-v8a/download-arm64-v8a-v1.0.0.koreplugin",
+          "size": 221941,
+          "sha256": "d2e59fadef7317a55b962148cea48b1691bc76db3dd4f7df02378b5dd3e561ce",
+          "publishedAt": "2027-01-01T07:32:01Z",
+          "minSdk": 26,
+          "minHostApi": 1,
+          "maxHostApi": 1,
+          "guardSha256": "f340c952ce358c0faed75d06f58f61ec7ed711290a10d2dc6f6cfb8ec2590712",
+          "incompatibleHostVersions": [
+            "1.0.25",
+            "1.0.23",
+            "1.0.22",
+            "1.0.21",
             "1.0.20",
             "1.0.19",
             "1.0.18",
