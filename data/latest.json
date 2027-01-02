@@ -1,18 +1,18 @@
 {
   "distribution": "restricted",
-  "releaseTag": "v2.0.0-build.6",
-  "releaseName": "Koreplay v2.0.0-build.6",
-  "publishedAt": "2027-01-01T07:32:01Z",
-  "hostVersion": "1.0.26",
+  "releaseTag": "v2.0.0-build.7",
+  "releaseName": "Koreplay v2.0.0-build.7",
+  "publishedAt": "2027-01-02T01:54:11Z",
+  "hostVersion": "1.0.27",
   "hostApi": 1,
   "packages": [
     {
       "id": "host",
       "abi": "all",
-      "version": "1.0.26",
-      "file": "Koreplay-mobile-universal-v1.0.26.apk",
-      "size": 19544512,
-      "sha256": "f7aa12475efb39a141dd7ddc503235819e3a3cd1dd89a283ea61cf02a6aaba2b"
+      "version": "1.0.27",
+      "file": "Koreplay-mobile-universal-v1.0.27.apk",
+      "size": 19696064,
+      "sha256": "e146187d524553f9a948fd338f2041a101f435065b06e0c59422db55a4a1a041"
     },
     {
       "id": "ijk",
@@ -65,18 +65,18 @@
     {
       "id": "node",
       "abi": "arm64-v8a",
-      "version": "1.0.3",
-      "file": "node-arm64-v8a-v1.0.3.koreplugin",
-      "size": 37244699,
-      "sha256": "52c05a4b989b67ca7b2aa81f1556b0c57dc3de6fcd0ee6469da4d36e7f07e4c5"
+      "version": "1.0.5",
+      "file": "node-arm64-v8a-v1.0.5.koreplugin",
+      "size": 37244635,
+      "sha256": "8b636c19686c0ed69a384b3dd7876ca011e4f42d31d087c0f369de9c5bee3bee"
     },
     {
       "id": "node",
       "abi": "armeabi-v7a",
-      "version": "1.0.2",
-      "file": "node-armeabi-v7a-v1.0.2.koreplugin",
-      "size": 36271683,
-      "sha256": "cb7d6fe9d709407e969e649d5beaf073180ee3259d219685015ee350896931df"
+      "version": "1.0.3",
+      "file": "node-armeabi-v7a-v1.0.3.koreplugin",
+      "size": 36271624,
+      "sha256": "ec9cc714f11ecd17518c19568e9d769899e700cbbd9facdfc225eebc5e7c1a8c"
     },
     {
       "id": "python",
@@ -113,70 +113,70 @@
     {
       "id": "ui",
       "abi": "arm64-v8a",
-      "version": "1.0.28",
-      "file": "ui-arm64-v8a-v1.0.28.koreplugin",
-      "size": 6103829,
-      "sha256": "28690487c4ff51a990cf3d403d354ca31bd810294984a053fc06de54ae3b0235"
+      "version": "1.0.29",
+      "file": "ui-arm64-v8a-v1.0.29.koreplugin",
+      "size": 6101510,
+      "sha256": "b1f099f8cafaada7c3a2335652c8c1c05416515accc2cb85493e6cf92848d42d"
     },
     {
       "id": "ui",
       "abi": "armeabi-v7a",
-      "version": "1.0.28",
-      "file": "ui-armeabi-v7a-v1.0.28.koreplugin",
-      "size": 6103514,
-      "sha256": "ae1c416fc9656f4d070b0e09c157394bbdc7706d207a8c01d9dcdb82084474a0"
+      "version": "1.0.29",
+      "file": "ui-armeabi-v7a-v1.0.29.koreplugin",
+      "size": 6101192,
+      "sha256": "6b8b1021524f13902ff39c0d4345239b80595588f4f40cf322d2feeb6f754fbd"
     },
     {
       "id": "audio",
       "abi": "arm64-v8a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "听书",
       "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
       "kind": "extension",
       "mark": "AU",
       "en": "audio",
-      "file": "audio-arm64-v8a-v1.0.1.koreplugin",
-      "size": 193978,
-      "sha256": "69a6745790617522c6f94d0a61e703d1186aafce1bf18b762a70c33933d56e97"
+      "file": "audio-arm64-v8a-v1.0.2.koreplugin",
+      "size": 193943,
+      "sha256": "37133df840d5c4c372e11e29aa9767c327128a19d94dd704f42bccef428dec6a"
     },
     {
       "id": "audio",
       "abi": "armeabi-v7a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "听书",
       "description": "听书书架与播放页，支持后台播放、章节切换与阅读进度",
       "kind": "extension",
       "mark": "AU",
       "en": "audio",
-      "file": "audio-armeabi-v7a-v1.0.1.koreplugin",
-      "size": 193977,
-      "sha256": "0f662141c82513f5821201a99f689e23c90d62389e461aef66e6f02dbec45a1c"
+      "file": "audio-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 193941,
+      "sha256": "4e0ee5efc85e9c98f774f3e5f6a03a629dcdd72027a42ff2ace34003bb93b8e8"
     },
     {
       "id": "comic",
       "abi": "arm64-v8a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "漫画",
       "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
       "kind": "extension",
       "mark": "CO",
       "en": "comic",
-      "file": "comic-arm64-v8a-v1.0.1.koreplugin",
-      "size": 216832,
-      "sha256": "8d1528aebb74935b63265b1a58af58531abc8bfb2af0e91ac98a65c051e14660"
+      "file": "comic-arm64-v8a-v1.0.2.koreplugin",
+      "size": 216757,
+      "sha256": "c93bb30292dd730772241dce3f5181a1783cb756154cc35b05a41193cdb095b4"
     },
     {
       "id": "comic",
       "abi": "armeabi-v7a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "漫画",
       "description": "漫画书架、分类与搜索，支持条漫滚动与页漫翻页两种阅读模式",
       "kind": "extension",
       "mark": "CO",
       "en": "comic",
-      "file": "comic-armeabi-v7a-v1.0.1.koreplugin",
-      "size": 216833,
-      "sha256": "3fb58b9b0f954c88962da4a6535c9dea8ac6101262305b3a4a9bf11778bb1fc5"
+      "file": "comic-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 216760,
+      "sha256": "2416277c16a7397c4193602f2e56cf4eae531aa055882e22323b636ee1efaa18"
     },
     {
       "id": "demo",
@@ -207,106 +207,106 @@
     {
       "id": "download",
       "abi": "arm64-v8a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "离线下载",
       "description": "按剧集和画质保存视频，支持多任务并发、多线程加速、边下边播、断点续传与空间管理",
       "kind": "extension",
       "mark": "DO",
       "en": "download",
-      "file": "download-arm64-v8a-v1.0.0.koreplugin",
-      "size": 221941,
-      "sha256": "d2e59fadef7317a55b962148cea48b1691bc76db3dd4f7df02378b5dd3e561ce"
+      "file": "download-arm64-v8a-v1.0.1.koreplugin",
+      "size": 221805,
+      "sha256": "f45af5f1f1c14fba9695dce1731c98486449a920d1b0e8105c385e44628386e6"
     },
     {
       "id": "download",
       "abi": "armeabi-v7a",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "name": "离线下载",
       "description": "按剧集和画质保存视频，支持多任务并发、多线程加速、边下边播、断点续传与空间管理",
       "kind": "extension",
       "mark": "DO",
       "en": "download",
-      "file": "download-armeabi-v7a-v1.0.0.koreplugin",
-      "size": 221939,
-      "sha256": "9532b3ad6f778a49ba18bae022d22fe15400fc039a0d41cb1035a98b11ff027d"
+      "file": "download-armeabi-v7a-v1.0.1.koreplugin",
+      "size": 221806,
+      "sha256": "7eba268f538214a9cff1485bd8236aeaafe1c75f73fd5f7d1957fcab30884948"
     },
     {
       "id": "nodeprojects",
       "abi": "arm64-v8a",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "name": "Node.js 项目管理器",
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "kind": "extension",
       "mark": "NO",
       "en": "nodeprojects",
-      "file": "nodeprojects-arm64-v8a-v1.0.3.koreplugin",
-      "size": 227413,
-      "sha256": "a08d86c5118187a9694355c67a5bf2e62219d79c85e65f893e8749fb784fc254"
+      "file": "nodeprojects-arm64-v8a-v1.0.5.koreplugin",
+      "size": 227297,
+      "sha256": "b56912660dd5575f445d884b6d9d95338176d967133c1c5060a2d6deb00d184c"
     },
     {
       "id": "nodeprojects",
       "abi": "armeabi-v7a",
-      "version": "1.0.3",
+      "version": "1.0.5",
       "name": "Node.js 项目管理器",
       "description": "导入本地 Node.js 项目，安装 npm 依赖，独立启动、停止和查看实时日志",
       "kind": "extension",
       "mark": "NO",
       "en": "nodeprojects",
-      "file": "nodeprojects-armeabi-v7a-v1.0.3.koreplugin",
-      "size": 227413,
-      "sha256": "626ba90db753e059b51e89c372e79624733ab4b25a60f1eb1405d7b532012841"
+      "file": "nodeprojects-armeabi-v7a-v1.0.5.koreplugin",
+      "size": 227299,
+      "sha256": "dc433dbdd73cf3fcd0728fbca23134e2cb35afce4b7b21a57600a20a104ba5d6"
     },
     {
       "id": "novel",
       "abi": "arm64-v8a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "小说",
       "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
       "kind": "extension",
       "mark": "NO",
       "en": "novel",
-      "file": "novel-arm64-v8a-v1.0.1.koreplugin",
-      "size": 253154,
-      "sha256": "07f89d8cd08cb16299dfbf9caa191fb9bbcc2a4bd71556e5df7550221c140583"
+      "file": "novel-arm64-v8a-v1.0.2.koreplugin",
+      "size": 253059,
+      "sha256": "caf8174445895eb6e17b16802656dfca2f61b834d71023e93b4b777827429961"
     },
     {
       "id": "novel",
       "abi": "armeabi-v7a",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "name": "小说",
       "description": "小说书架、分类与搜索，支持阅读进度与本机离线下载",
       "kind": "extension",
       "mark": "NO",
       "en": "novel",
-      "file": "novel-armeabi-v7a-v1.0.1.koreplugin",
-      "size": 253158,
-      "sha256": "cc957cd8676f2d539840aff2541bfeecf95446ee35256e153cec69f16aba2aca"
+      "file": "novel-armeabi-v7a-v1.0.2.koreplugin",
+      "size": 253061,
+      "sha256": "adbbc0efed78dd921bf074620292916eb174e1d879e21b8f83dc6a7fa9559fed"
     },
     {
       "id": "zhuiju",
       "abi": "arm64-v8a",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-arm64-v8a-v1.0.15.koreplugin",
-      "size": 659379,
-      "sha256": "6066b15a7cb4dccbcae96942776c031a218cb2c1d80d2457c4169ebc7d20e72a"
+      "file": "zhuiju-arm64-v8a-v1.0.16.koreplugin",
+      "size": 658457,
+      "sha256": "9e660ed85081613156a73b4572eb56eca734ec876f22069de19f5cdded97985d"
     },
     {
       "id": "zhuiju",
       "abi": "armeabi-v7a",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "name": "追剧",
       "description": "追剧推荐、追更周历、详情页追更与剧评、高级配置",
       "kind": "extension",
       "mark": "ZH",
       "en": "zhuiju",
-      "file": "zhuiju-armeabi-v7a-v1.0.15.koreplugin",
-      "size": 659382,
-      "sha256": "d207bcce2e1dc6a78784093c019c7bc8279d17076e4652007ce06dd7279571bc"
+      "file": "zhuiju-armeabi-v7a-v1.0.16.koreplugin",
+      "size": 658455,
+      "sha256": "b310875e7f35ce084b7a9cfa49ca9a091853f36d13a6ad3920f92f1638a9a625"
     }
   ],
   "checksums": "./data/SHA256SUMS"
